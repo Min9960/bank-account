@@ -23,5 +23,15 @@ class Account:
 
 acc_arr = []  
 
+def show_menu():
+    print("-----Menu-----")
+    print("1. 계좌개설")
+    print("2. 입금")
+    print("3. 출금")
+    print("4. 계좌번호 전체 출력")
+    print("5. 프로그램 종료")
+
+
+
 if __name__ == "__main__":
     main()
